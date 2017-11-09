@@ -6,7 +6,7 @@ This simulator uses a decentralized network structure of a server and multiple c
 * **Server** - Runs the master simulation and algorithms, manages communication with all of the clients, and allows admin control over all aspects of the simulation and clients.
 * **Client** - Very lightweight application that renders the simulation information, based on data received from the server.
 
-### Tutorials
+#### Tutorials
 
 https://github.com/lidgren/lidgren-network-gen3/wiki/Basics
 
@@ -44,7 +44,7 @@ To receive a message from client:
          server.Recycle(msg);
     }
 
-It is important to not that msg.ReadInt32(); will delete the Int(and msg.ReadString() will delete the string) so tey can only be run once.
+It is important to not that msg.ReadInt32(); will delete the Int and msg.ReadString() will delete the string so they can only be run once.
 
 To send a message to client you must have the NetConnection to that specific client. This can be aquired in inmsg.SenderConnection when the client sends the server a message:
 
@@ -67,3 +67,5 @@ To start the client and connect to the server:
 Sending a message to the server is the same as the server sending a message to the client, however without inmsg.SenderConnection:
  
     _client.SendMessage(outmsg, NetDeliveryMethod.ReliableOrdered);
+
+Recieving messages from the server works in the same way as it does in the server.
