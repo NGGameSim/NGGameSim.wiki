@@ -20,6 +20,7 @@ To include Lidgren in your code:
 
 To start the server:
 
+    NetServer server;
     NetPeerConfiguration config = new NetPeerConfiguration("NGGameSim");
     config.Port = 8100;
     config.LocalAddress = new System.Net.IPAddress(new byte[] { 127, 0, 0, 1 });
@@ -60,6 +61,7 @@ outmsg.Write("Your message") will send a message that will be processed as a str
 To start the client and connect to the server:
 
     NetPeerConfiguration config = new NetPeerConfiguration("NGGameSim");
+    NetClient _client;
     _client = new NetClient(config);
     _client.Start();
     _client.Connect("127.0.0.1", 8100);
