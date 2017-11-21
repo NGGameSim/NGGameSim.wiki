@@ -1,31 +1,31 @@
-# C# API Functions V1.0
+# C# API Functions V1.1
 
 ## UAV specific functions
-* uav_move_x(x)
-  * Moves reconnaissance UAV up **x** units
-  * Returns nothing
-* uav_move_y(y)
-  * Moves reconnaissance UAV up **y** units
+* uav_set_direction(Heading, Direction)
+  * Sends asynchronous (non-blocking) command that sets the new heading with respective direction. (Left/right)
+  * Upon successful return, returns newly set heading
+  * Upon unsuccessful return, returns previous heading.
+* uav_set_speed(Speed)
+  * Sends asynchronous command to set the new speed.
+    * Speeds: Slow, Medium, Fast.
   * Returns nothing
 * uav_scan()
-  * Preforms a scan in (???) number of spaces.
+  * Preforms a scan in (???) number of spaces/units.
   * Returns boolean on whether or not enemy tank was detected.
   * Limitations: can only be preformed once per turn.
 
 ## Tank specific functions
-* tank_move_x(x)
-  * Moves reconnaissance tank up **x** units
+* tank_set_direction(Heading, Direction)
+  * Sends asynchronous (non-blocking) command that sets the new heading with respective direction. (Left/right)
+  * Upon successful return, returns newly set heading
+  * Upon unsuccessful return, returns previous heading.
+* tank_set_speed(Speed)
+  * Sends asynchronous command to set the new speed.
+    * Speeds: Slow, Medium, Fast.
   * Returns nothing
-* tank_move_y(y)
-  * Moves reconnaissance tank up **y** units
-  * Returns nothing
-* tank_fire(x,y)
-  * Fires shell at coordinates (x,y)
-  * Returns nothing
-* tank_check_ammo()
-  * Returns an integer of the ammo capacity for the tank.
+* tank_fire(Heading, Power)
+  * Fires shell at Heading with Power
+  * Returns Boolean whether successfully fired.
+* tank_get_ammo()
+  * Returns an integer of the remaining ammo in the tank.
 
-## Universal functions
-* rotate_(object)(r)
-  * Rotates object r degrees clockwise.
-  * Returns nothing.
