@@ -1,6 +1,6 @@
-# C# API Functions V1.1
+# C# API Functions V1.1.1
 
-## UAV specific functions
+### UAV specific functions
 * uav_set_direction(Heading, Direction)
   * Sends asynchronous (non-blocking) command that sets the new heading with respective direction. (Left/right)
   * Upon successful return, returns newly set heading
@@ -14,7 +14,7 @@
   * Returns boolean on whether or not enemy tank was detected.
   * Limitations: can only be preformed once per turn.
 
-## Tank specific functions
+### Tank specific functions
 * tank_set_direction(Heading, Direction)
   * Sends asynchronous (non-blocking) command that sets the new heading with respective direction. (Left/right)
   * Upon successful return, returns newly set heading
