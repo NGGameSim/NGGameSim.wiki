@@ -1,4 +1,3 @@
-Call Algorithm Updates  
 Interpolate current->target speeds/headings  
   -Catmull-Rom  
 Position Updates  
@@ -10,4 +9,5 @@ Handle Existing Missiles
     -Where did we hit?  
     -Mark if someone dead  
 Check who is dead->win, lose, draw  
+Call Algorithm Updates  
 Repeat  
