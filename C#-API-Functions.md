@@ -20,5 +20,6 @@ Bool CanFire()
 ### Constants
 ViewRadius  
 * The radius at which the UAV can see around it for the enemy tank.
+
 BoomRange  
 * The range within which a tank can fire at another tank.
