@@ -1,27 +1,28 @@
 # C# API Functions V1.2
-```csharp
-Position Get{Tank,UAV}Position()
-```
-Int Get{Tank,UAV}Speed()  
-Int Get{Tank,UAV}Heading()  
-Int GetRemainingMissiles()  
+`Position Get{Tank,UAV}Position()`
+
+`int Get{Tank,UAV}Speed()`
+
+`int Get{Tank,UAV}Heading()`
+
+`int GetRemainingMissiles()`
   
-Position GetLastKnownPosition()  
+`Position GetLastKnownPosition()`
 * Returns FriendlyUAV.LastKnownPosition. 
-Bool DetectedThisTurn()  
+`bool DetectedThisTurn()`
 * Returns FriendlyUAV.DetectedThisTurn. Indicates if the enemy tank was detected by the UAV this turn.
   
-Void Set{Tank,UAV}Speed(Int TargetSpeed)  
-Void Set{Tank,UAV}Heading(Int TargetHeading)  
+`void Set{Tank,UAV}Speed(int TargetSpeed)`
+`void Set{Tank,UAV}Heading(int TargetHeading)`
   
-Bool Fire(TargetPosition)  
-* Attempts to fire at the TargetPosition. Returns 'true' on a hit. Returns 'false' on a miss or failure to fire.
-Bool CanFire() 
+`bool Fire(Position TargetPosition)`
+* Attempts to fire at the TargetPosition. Returns 'true' if it fired correctly. Returns 'false' on failure to fire.
+`bool CanFire()`
 * Returns 'true' if the tank has ammo and has not already fired this turn. Returns 'false' otherwise.
 
 ### Constants
-ViewRadius  
+`int ViewRadius`
 * The radius at which the UAV can see around it for the enemy tank.
 
-BoomRange  
+`float BoomRange`
 * The range within which a tank can fire at another tank.
