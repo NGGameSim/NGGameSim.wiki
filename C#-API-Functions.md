@@ -1,9 +1,9 @@
 # C# API Functions V1.2
 `Position Get{Tank,UAV}Position()`
 
-`int Get{Tank,UAV}Speed()`
+`float Get{Tank,UAV}Speed()`
 
-`int Get{Tank,UAV}Heading()`
+`float Get{Tank,UAV}Heading()`
 
 `int GetRemainingMissiles()`
   
@@ -12,8 +12,8 @@
 `bool DetectedThisTurn()`
 * Returns FriendlyUAV.DetectedThisTurn. Indicates if the enemy tank was detected by the UAV this turn.
   
-`void Set{Tank,UAV}Speed(int TargetSpeed)`
-`void Set{Tank,UAV}Heading(int TargetHeading)`
+`void Set{Tank,UAV}Speed(float TargetSpeed)`
+`void Set{Tank,UAV}Heading(float TargetHeading)`
   
 `bool Fire(Position TargetPosition)`
 * Attempts to fire at the TargetPosition. Returns 'true' if it fired correctly. Returns 'false' on failure to fire.
