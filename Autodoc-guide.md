@@ -1,0 +1,1 @@
+To user the autodocumenter, install doxygen, run doxywizard, and open the "doxyfile" in the Documentation folder. Then go to the run tab and hit "run doxygen." The documentation will be in the Documentation folder. 
