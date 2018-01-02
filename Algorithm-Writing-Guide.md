@@ -24,4 +24,4 @@ UAV Scanning Range: X meters.
 
 Missile Speed: X meters per second.
 
-The full list of algorithm functions can be found here.
+The full list of algorithm functions can be found [here](http://htmlpreview.github.io/?https://github.com/NGGameSim/NGGameSim/blob/autodoc/Documentation/html/class_n_g_a_p_i_1_1_a_p_i.html).
