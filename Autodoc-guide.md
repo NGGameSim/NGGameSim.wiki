@@ -1,1 +1,1 @@
-To user the autodocumenter, install doxygen, run doxywizard, and open the "doxyfile" in the Documentation folder. Then go to the run tab and hit "run doxygen." The documentation will be in the Documentation folder. 
+To user the auto-documenter, install doxygen and run doxywizard. The select the directory for doxygen to run as "NGGameSim." Then go to file, open, and open the "doxyfile" in the NGGameSim/Documentation folder. Then go to the run tab and hit "run doxygen." The documentation will be in the Documentation folder. 
