@@ -1,3 +1,1 @@
-The admin GUI will allow the administrators to select algorithms to match by typing in a path to the algorithms. They can then see the result of the simulation.
-
-https://imgur.com/a/4mj0S
+The admin GUI runs through SimulationManager and will allow the administrators to select algorithms to match by typing in a path to the algorithms, currently it just runs the stupid algorithms. There are three options to run the algorithms, one to run the simulation once with state information printed, another to continually run the simulation with the winning team printed, and another to continually run 500 algorithms with winning percentages displayed. 
