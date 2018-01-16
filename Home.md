@@ -6,4 +6,5 @@ Welcome to the documentation home for the Northrop Grumman Game Simulator projec
 * [[Update Structure]]
 
 ### API Wiki
+* [[Algorithm Overview]]
 * [[C# API Functions]]
