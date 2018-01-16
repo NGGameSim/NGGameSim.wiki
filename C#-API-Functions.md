@@ -9,6 +9,7 @@
   
 `Position GetLastKnownPosition()`
 * Returns FriendlyUAV.LastKnownPosition. 
+
 `bool DetectedThisTurn()`
 * Returns FriendlyUAV.DetectedThisTurn. Indicates if the enemy tank was detected by the UAV this turn.
   
@@ -17,6 +18,7 @@
   
 `bool Fire(Position TargetPosition)`
 * Attempts to fire at the TargetPosition. Returns 'true' if it fired correctly. Returns 'false' on failure to fire.
+
 `bool CanFire()`
 * Returns 'true' if the tank has ammo and has not already fired this turn. Returns 'false' otherwise.
 
