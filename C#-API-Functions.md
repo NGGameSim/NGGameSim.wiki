@@ -14,6 +14,7 @@
 * Returns FriendlyUAV.DetectedThisTurn. Indicates if the enemy tank was detected by the UAV this turn.
   
 `void Set{Tank,UAV}Speed(float TargetSpeed)`
+
 `void Set{Tank,UAV}Heading(float TargetHeading)`
   
 `bool Fire(Position TargetPosition)`
