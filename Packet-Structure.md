@@ -43,6 +43,11 @@ Every packet starts with an unsigned integer one byte long (values 0-255 inclusi
 * Frequency: Whenever a simulation ends.
 * Layout:
   * `0 - 1`  - Opcode (3)
-  * `1 - 2`  - Result (UInt8)  -  `0` for draw, `1` for team 1 win, `2` for team 2 win
+  * `1 - 2`  - Result (UInt8)  -  The game result
+    * `0` for draw
+    * `1` for team 1 win, by destroying team 2
+    * `2` for team 2 win, by destroying team 1
+    * `3` for team 1 win, by team 2 going out of bounds
+    * `4` for team 2 win, by team 1 going out of bounds
   * `2 - 6`  - Total Frame Count (UInt32)  -  The number of frames the simulation ran for
-  * `6 - 10` - Total Time (float)  -  The number of second that the simulation ran for
+  * `6 - 10` - Total Time (float)  -  The number of seconds that the simulation ran for
