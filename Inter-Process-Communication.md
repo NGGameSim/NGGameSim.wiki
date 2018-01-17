@@ -6,6 +6,8 @@ This simulator uses a decentralized network structure of a server and multiple c
 * **Server** - Runs the master simulation and algorithms, manages communication with all of the clients, and allows admin control over all aspects of the simulation and clients.
 * **Client** - Very lightweight application that renders the simulation information, based on data received from the server.
 
+The packet structure can be found [[Here|Packet Structure]].
+
 #### Tutorials
 
 https://github.com/lidgren/lidgren-network-gen3/wiki/Basics
