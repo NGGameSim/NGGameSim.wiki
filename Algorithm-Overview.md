@@ -1,1 +1,0 @@
-TODO: General overview of how to write algorithms, and how the update sequence works
