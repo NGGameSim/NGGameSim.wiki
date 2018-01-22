@@ -11,5 +11,4 @@ Welcome to the documentation home for the Northrop Grumman Game Simulator projec
 
 ### API Wiki
 * [[Algorithm Overview]]
-* [[Algorithm Writing Guide]]
 * [[C# API Functions]]
