@@ -4,8 +4,12 @@ Welcome to the documentation home for the Northrop Grumman Game Simulator projec
 * [[Inter Process Communication]]
 * [[User Interface - Eto.Forms]]
 * [[Update Structure]]
+
 ### Technical Subsystems
-* 
+* [[Packet Structure]]
+* [[Inter Process Communication]]
+
 ### API Wiki
 * [[Algorithm Overview]]
+* [[Algorithm Writing Guide]]
 * [[C# API Functions]]
