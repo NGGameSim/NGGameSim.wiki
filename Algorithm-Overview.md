@@ -16,4 +16,4 @@ Missile blast frange: 22 meters.
 
 UAV Scanning Range: 100 meters. 
 
-The full list of algorithm functions you can call can be found here(Where will be put the documentation?)
+All the API functions that you can call are in API.cs.
