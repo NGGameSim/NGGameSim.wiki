@@ -4,7 +4,7 @@ There are two ways to start writing a user algorithm. One is to directly modify 
 
 **Testing an Algorithm**
 
-We currently test the system by running it directly through visual studio. If you modify StupidAlgorithm1.cs or StupidAlgorithm2.cs in SimManager you can test the algorithms by running the system. To do so you have to run SimManager and SimViewer. In Visual Studio you can do this by going to Solution Explorer and right clicking on the solution, then setting SimManager and SimViewer to Start. Once you start running/debugging you should see windows for both SimManager and SimViewer.  On one of the SimManager windows there are three options, one to show a game in depth, another to continually run games and print the result, and another to continually run 500 games and print the winning percentages. If you run 1 game in depth SimViewer will show the positions of the tanks and UAVs throughout the game.
+We currently test the system by running it directly through visual studio. If you modify StupidAlgorithm1.cs or StupidAlgorithm2.cs in SimManager you can test the algorithms by running the program. To do so you have to run SimManager and SimViewer. In Visual Studio you can do this by going to Solution Explorer and right clicking on the solution, then setting SimManager and SimViewer to Start. Once you start running/debugging you should see windows for both SimManager and SimViewer.  On one of the SimManager windows there are three options, one to show a game in depth, another to continually run games and print the result, and another to continually run 500 games and print the winning percentages. If you run 1 game in depth SimViewer will show the positions of the tanks and UAVs throughout the game.
 
 **Rules of the Game**
 
