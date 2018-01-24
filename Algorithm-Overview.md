@@ -1,6 +1,6 @@
 **Writing an Algorithm**
 
-There are two ways to start writing a user algorithm. One is to directly modify StupidAlgorithm1.cs or StupidAlgorithm2.cs in SimManager. This other is to create a new project and then add a reference to our dynamic link library. In the future we will release versions of only the dll file, which is all that is needed to write user algorithms. The dll file you'll need is NGAPI.dll in NGAPI/bin; you'll need to build the project to generate the file. If you are working in Visual Studio you can add a reference by going to the solution explorer and then references -> add reference, then select the dll file.
+There are two ways to start writing a user algorithm. One is to directly modify StupidAlgorithm1.cs or StupidAlgorithm2.cs in SimManager. The other is to create a new project and then add a reference to our dynamic link library. In the future we will release versions of only the dll file, which is all that is needed to write user algorithms. The dll file you'll need is NGAPI.dll in NGAPI/bin; you'll need to build the project to generate the file. If you are working in Visual Studio you can add a reference by going to the solution explorer and then references -> add reference, then select the dll file.
 
 **Testing an Algorithm**
 
