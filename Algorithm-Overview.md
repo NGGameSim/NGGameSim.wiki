@@ -11,13 +11,22 @@ The algorithm class can have any additional member variables or functions that a
 
 **Testing an Algorithm**
 
-We currently test the system by running it directly through visual studio. If you modify StupidAlgorithm1.cs or StupidAlgorithm2.cs in SimManager you can test the algorithms by running the program. To do so you have to run SimManager and SimViewer. In Visual Studio you can do this by going to Solution Explorer and right clicking on the solution, then setting SimManager and SimViewer to Start. Once you start running/debugging you should see windows for both SimManager and SimViewer.  On one of the SimManager windows there are three options, one to show a game in depth, another to continually run games and print the result, and another to continually run 500 games and print the winning percentages. If you run 1 game in depth SimViewer will show the positions of the tanks and UAVs throughout the game.
+In order to test an algorithm, you will need the SimViewer and SimManager applications provided as a release, or by building them yourself from scratch.
+
+First, run the SimManager app, and you will see the window where you can select the ".dll" file that contains your compiled algorithm. You can either select a single algorithm to load, or load two algorithms at once. If the path box is left empty, that algorithm will be replaced by our dummy algorithm that is built into the application.
+
+Next, launch the SimViewer app. It will automatically connect to the localhost server that the manager application started, and will wait for state packets to come in from the server. There is a legend on the viewer as to what the symbols on the field mean. The viewer will automatically show the simulation state as the server runs without any additional input from the user.
+
+Once the viewer is connected to the server and some algorithms have been loaded, you can press one of the three game type buttons on the manager to start a game. The options are as follows:
+* Run Single Game - Runs a single game at the normal rate.
+* Run Games Continuously - *Currently Disabled*
+* Run 500 Games Continuously - *Currently Disabled*
 
 **Rules of the Game**
 
 You will write a algorithm to control a tank and a UAV on a simulated battlefield. The UAV will fly at a fixed altitude and detect the opposing tank's position if it's within its scanning radius. Tanks will be armed with five missiles, automatically re-loading after both tanks run out. Tanks are 1 hit kill and if either the tank or the UAV leaves the battlefield the result is an automatic loss. The game will last until one tank is destroyed or disqualified or 1000 turns have passed. 
 
-At present the battlefield is a square 1,000 meters wide,(We plan to expand it to 40,000 meters) centered on the point (0,0). You can get and set the speed in meters per second and heading in angles.(With angle 0 corresponding to a tank going in the positive X direction and with angle values ranging from 0 to 360) The changing of the heading and speed are currently instantaneous but we plan to limit them later. Tanks can fire 1 missile per turn. Missiles will be in the air for 20 turns no matter how far the tank is from its target, we plan to change this later.
+At present the battlefield is a square 1,000 meters wide (we plan to expand it to 40,000 meters) centered on the point (0,0). You can get and set the speed in meters per second and heading in angles.(With angle 0 corresponding to a tank going in the positive X direction and with angle values ranging from 0 to 360) The changing of the heading and speed are currently instantaneous but we plan to limit them later. Tanks can fire 1 missile per turn. Missiles will be in the air for 20 turns no matter how far the tank is from its target, we plan to change this later.
 
 Each turn lasts 1 simulated second. The algorithms will be called at the beginning of the turn, allowing the user to call functions. It does not matter which user algorithm is called first, as the _effects_ of calling them do not occur until after both are called. The following are the characteristics and limits of the tank and UAV:
 
