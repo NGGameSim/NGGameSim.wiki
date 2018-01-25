@@ -1,6 +1,13 @@
 **Writing an Algorithm**
 
-There are two ways to start writing a user algorithm. One is to directly modify StupidAlgorithm1.cs or StupidAlgorithm2.cs in SimManager. The other is to create a new project and then add a reference to our dynamic link library. In the future we will release versions of only the dll file, which is all that is needed to write user algorithms. The dll file you'll need is NGAPI.dll in NGAPI/bin; you'll need to build the project to generate the file. If you are working in Visual Studio you can add a reference by going to the solution explorer and then references -> add reference, then select the dll file.
+In order to write your own algorithm, either download the latest source and build from scratch, or grab one of the release versions from Github. Grab the "NGAPI.dll" file, and add it as a reference to your own class library project in Visual Studio.
+
+In your project, create a class that extends the `NGAPI.Algorithm` class. Override the `Update` function, and add your algorithm logic to this function. This function is called 10 times a second while the simulation is running. Other than overriding the Update function, the only other requirements for your algorithm class are:
+* The class cannot be marked `abstract`
+* The class cannot have a generic type argument
+* The class must have a default no-args constructor
+
+The algorithm class can have any additional member variables or functions that are required. They cannot reference any assemblies other than the default C# standard library, and the NGAPI library.
 
 **Testing an Algorithm**
 
