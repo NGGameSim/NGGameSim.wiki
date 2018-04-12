@@ -11,7 +11,7 @@ The algorithm class can have any additional member variables or functions that a
 
 **Testing an Algorithm**
 
-In order to test an algorithm, you will need the SimViewer and SimManager applications provided as a release, or by building them yourself from scratch.
+In order to test an algorithm, you will need the SimViewer and SimManager applications provided as a release, or to buildi them yourself from scratch.
 
 First, run the SimManager app, and you will see the window where you can select the ".dll" file that contains your compiled algorithm. You can either select a single algorithm to load, or load two algorithms at once. If the path box is left empty, that algorithm will be replaced by our dummy algorithm that is built into the application.
 
@@ -36,7 +36,7 @@ UAV speed range: 7-26 meters per second.
 
 Tank firing range: 4000 meters.
 
-Missile blast frange: 22 meters.
+Missile blast range: 22 meters.
 
 UAV Scanning Range: 100 meters. 
 
