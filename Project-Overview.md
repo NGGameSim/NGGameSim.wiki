@@ -16,4 +16,4 @@ The projects are built using Protobuild, allowing easy text-based cross-platform
 
 **Running**
 
-In Visual Studio, open "project/solution" and select the NG.GameSim.<platform>.sln file. Then, right-click on the solution file in the solution explorer. Under startup projects select "Multiple startup projects" and set SimManager and Simviewer to "Start." Make sure NGAPI and SimCommon are set to "none." Then, go to debug -> start debugging to run the project. 
+In Visual Studio, open "project/solution" and select the NG.GameSim.<platform>.sln file. Then, right-click on the solution file in the solution explorer. Under startup projects select "Multiple startup projects" and set SimManager and SimViewer to "Start." Make sure NGAPI and SimCommon are set to "none." Then, go to debug -> start debugging to run the project. 
