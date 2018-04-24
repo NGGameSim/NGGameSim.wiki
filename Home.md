@@ -1,6 +1,6 @@
 Welcome to the documentation home for the Northrop Grumman Game Simulator project. This wiki contains much of the internal documentation used for the development of the project. It will also contain information later on the algorithm API and instructions on how to use the program.
 
-### Major Source-code structure
+### Major Source-code Structure
 * [[SimManager]]
 * [[SimViewer]]
 
