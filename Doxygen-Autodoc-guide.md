@@ -1,3 +1,7 @@
+###### A recompiled doxygen document of the entire project can be found here: https://nggamesim.github.io/NGGamSimDocumentation/
+
+###### Alternatively, to use compile your own documentation, follow these steps:
+
 1. To user the auto-documenter, install doxygen and run doxywizard. 
 
 2. Then select the directory for doxygen to run as "NGGameSim." 
