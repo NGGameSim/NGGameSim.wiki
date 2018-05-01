@@ -24,20 +24,12 @@ Once the viewer is connected to the server and some algorithms have been loaded,
 
 **Rules of the Game**
 
-You will write a algorithm to control a tank and a UAV on a simulated battlefield. The UAV will fly at a fixed altitude and detect the opposing tank's position if it's within its scanning radius. Tanks will be armed with five missiles, automatically re-loading after both tanks run out. Tanks are 1 hit kill and if either the tank or the UAV leaves the battlefield the result is an automatic loss. The game will last until one tank is destroyed or disqualified or 1000 turns have passed. 
+You will write a algorithm to control a tank and a UAV on a simulated battlefield. The UAV will fly at a fixed altitude and detect the opposing tank's position if it's within its scanning radius. Tanks will be armed with five missiles, automatically re-loading after both tanks run out. Tanks are 1 hit kill and if either the tank or the UAV leaves the battlefield the result is an automatic loss. Tanks can fire 1 missile per turn. The game will last until one tank is destroyed or disqualified or 1000 turns have passed. Each turn lasts 1 simulated second. The algorithms will be called at the beginning of the turn, allowing the user to call functions. It does not matter which user algorithm is called first, as the _effects_ of calling them do not occur until after both are called.
 
-At present the battlefield is a square 1,000 meters wide (we plan to expand it to 40,000 meters) centered on the point (0,0). You can get and set the speed in meters per second and heading in angles.(With angle 0 corresponding to a tank going in the positive X direction and with angle values ranging from 0 to 360) The changing of the heading and speed are currently instantaneous but we plan to limit them later. Tanks can fire 1 missile per turn. Missiles will be in the air for 20 turns no matter how far the tank is from its target, we plan to change this later.
+The functions you can call are found in the API class:
 
-Each turn lasts 1 simulated second. The algorithms will be called at the beginning of the turn, allowing the user to call functions. It does not matter which user algorithm is called first, as the _effects_ of calling them do not occur until after both are called. The following are the characteristics and limits of the tank and UAV:
+[API Functions Documentation Page ](https://nggamesim.github.io/NGGamSimDocumentation/class_n_g_a_p_i_1_1_a_p_i.html) 
 
-Tank speed range: 0-13 meters per second.
+Characteristics of the tank and UAV(speed, firing range, ect) can be found in the counstants page:
 
-UAV speed range: 7-26 meters per second.
-
-Tank firing range: 4000 meters.
-
-Missile blast range: 22 meters.
-
-UAV Scanning Range: 100 meters. 
-
-All the API functions that you can call are in API.cs.
+[Constants Documentation page](https://nggamesim.github.io/NGGamSimDocumentation/class_n_g_a_p_i_1_1_constants.html)
