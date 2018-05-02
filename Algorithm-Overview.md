@@ -1,6 +1,6 @@
 **Writing an Algorithm**
 
-In order to write your own algorithm, either download the latest source and build from scratch, or grab one of the release versions from Github. Grab the "NGAPI.dll" file, and add it as a reference to your own class library project in Visual Studio.
+In order to write your own algorithm, either download the latest source and build from scratch, or grab one of the release versions from Github. Create a project to write your algorithm in by going to "new project," then select the .NET Standard node followed by the Class Library (.NET Standard) project template. Then, right click on "dependencies" in the solution explorer and go to add reference, browse, and then find the dll file, either from the release or generated on your machine. If you are adding it from your machine, note that the project must have been built once, and that it will be found in the bin of NGGameSim.NGAPI. 
 
 In your project, create a class that extends the `NGAPI.Algorithm` class. Override the `Update` function, and add your algorithm logic to this function. This function is called 10 times a second while the simulation is running. Other than overriding the Update function, the only other requirements for your algorithm class are:
 * The class cannot be marked `abstract`
