@@ -4,16 +4,16 @@ This project requires Monogame and an editor for C#. We used Visual Studio as ou
 
 **Building**
 
-The projects are built using Protobuild, allowing easy text-based cross-platform project definition files. In order to contribute, follow these steps:
+After you download the project from git, execute Protobuild.exe --generate <platform> in the main directory, where <platform> is one of: "Windows", "Linux", or "MacOS". If you are on a non-Windows platform, you will need to add mono before the Protobuild.exe call. Using Visual Studio, open the project using the ".sln" file that Protobuild has generated
 
-1. Run Protobuild.exe --generate <platform>, where <platform> is one of: "Windows", "Linux", or "MacOS". If you are on a non-Windows platform, you will need to add mono before the Protobuild.exe call.
+If when editing you have added/removed files, or changed project settings, you will have to run Protobuild.exe --sync to update the project definition files with the changes you made. Again, non-Windows users will need to add mono before the Protobuild.exe call. If you forget to sync before deleting the solution file, your new files will remain on disk, but all file changes to the project will not be saved and will need to be redone. If you ever want to clean up the generated files, run Protobuild.exe --clean
 
-2. Open the generated '.sln' file in your favorite IDE, and develop as necessary.
+**Running on a Single Machine**
 
-3. If you have added/removed files, or changed project settings, you will have to run Protobuild.exe --sync to update the project definition files with the changes you made. Again, non-Windows users will need to add mono before the Protobuild.exe call. If you forget to sync before deleting the solution file, your new files will remain on disk, but all file changes to the project will not be saved and will need to be redone.
+In Visual Studio, after opening the prohect, right-click on the solution file in the solution explorer. Under startup projects select "Multiple startup projects" and set SimManager and SimViewer to "Start." Make sure NGAPI is set to "none." Then, go to debug -> start debugging to run the project. In SimManager, you'll be able to select two algorithms 
 
-4. If you ever want to clean up the generated files, run Protobuild.exe --clean
+**Runing on Multiple Machines**
 
-**Running**
+**Writing an Algorithm**
 
-In Visual Studio, open "project/solution" and select the NG.GameSim.<platform>.sln file. Then, right-click on the solution file in the solution explorer. Under startup projects select "Multiple startup projects" and set SimManager and SimViewer to "Start." Make sure NGAPI and SimCommon are set to "none." Then, go to debug -> start debugging to run the project. 
+See [Algorithm Overview](https://github.com/NGGameSim/NGGameSim/wiki/Algorithm-Overview/)
