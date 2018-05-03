@@ -18,4 +18,4 @@ Welcome to the documentation home for the Northrop Grumman Game Simulator projec
 * [[C# API Functions]]
 
 ### Doxygen Generated Documentation
-* [NGGamSim Documentation](https://nggamesim.github.io/NGGamSimDocumentation/md___users_bryanbrent__documents__github__n_g_game_sim__r_e_a_d_m_e.html)
+* [NGGameSim Documentation](https://nggamesim.github.io/NGGamSimDocumentation/md___users_bryanbrent__documents__github__n_g_game_sim__r_e_a_d_m_e.html)
