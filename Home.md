@@ -15,6 +15,7 @@ Welcome to the documentation home for the Northrop Grumman Game Simulator projec
 * [[Inter Process Communication]]
 
 ### API Wiki
+* [[Project Overview]]
 * [[Algorithm Overview]]
 * [[C# API Functions]]
 
