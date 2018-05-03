@@ -2,7 +2,7 @@
 
 ## Summary
 
-This project holds all of the entity classes as well as the API, constants, and the base class for the algorithm. It is worth noting that classes in this project are marked internal 
+This project holds all of the entity classes as well as the API, constants, and the base class for the algorithm. It is worth noting that most classes in this project are marked internal. The internals in this project are forwarded to the SimViewer and SimManager projects, allowing them to be accessed by the simulation engine itself, while still hiding them from the algorithms to prevent cheating.
 
 ## File Descriptions
 
@@ -42,7 +42,7 @@ Class used to represent the position of entities. It is constructed using X and 
 
 ### Simulation.cs
 
-Base class for the simulation itself. Contains instances of two teams.
+Base class for the simulation itself. Contains instances of two teams. The actual instance of the simulation referenced by the algorithms exists in the SimManager application.
 
 ### Tank.cs
 
