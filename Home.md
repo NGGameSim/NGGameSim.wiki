@@ -3,6 +3,7 @@ Welcome to the documentation home for the Northrop Grumman Game Simulator projec
 ### Major Source-code Structure
 * [[SimManager]]
 * [[SimViewer]]
+* [[NGAPI]]
 
 ### Major Subsystems
 * [[Inter Process Communication]]
