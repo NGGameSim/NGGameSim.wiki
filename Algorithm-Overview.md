@@ -26,6 +26,6 @@ The functions you can call are found in the API class:
 
 [API Functions Documentation Page ](https://nggamesim.github.io/NGGamSimDocumentation/class_n_g_a_p_i_1_1_a_p_i.html) 
 
-Characteristics of the tank and UAV(speed, firing range, ect) can be found in the counstants page:
+Characteristics of the tank and UAV(speed, firing range, ect) can be found in the constants page:
 
 [Constants Documentation page](https://nggamesim.github.io/NGGamSimDocumentation/class_n_g_a_p_i_1_1_constants.html)
