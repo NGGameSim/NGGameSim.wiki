@@ -10,7 +10,7 @@ If when editing you have added/removed files, or changed project settings, you w
 
 **Running on a Single Machine**
 
-In Visual Studio, after opening the prohect, right-click on the solution file in the solution explorer. Under startup projects select "Multiple startup projects" and set SimManager and SimViewer to "Start." Make sure NGAPI is set to "none." Then, go to debug -> start debugging to run the project. In SimManager, you'll be able to select two algorithms and play them against one another, if you don't select algorithms, the program will run with the default algorithm.
+In Visual Studio, after opening the project, right-click on the solution file in the solution explorer. Under startup projects select "Multiple startup projects" and set SimManager and SimViewer to "Start." Make sure NGAPI is set to "none." Then, go to debug -> start debugging to run the project. In SimManager, you'll be able to select two algorithms and play them against one another, if you don't select algorithms, the program will run with the default algorithm.
 
 **Runing on Multiple Machines**
 
