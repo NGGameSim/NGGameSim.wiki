@@ -16,19 +16,19 @@ The SimViewer executable and solution contains, for all intents and purposes, th
 
 ### Content Folder 
 
-Holds all model, sprite, and texture files for rendering.
+Holds all model, sprite, and texture files for rendering. This is controlled by the MonoGame content project and related pipeline. Changing any content information must be done outside of Visual Studio.
 
 ### Graphics Folder
 
-Holds all necessary camera code as well as rendering code for the view radius and view cone models.
+Holds all necessary camera code as well as rendering code for the view radius and view cone models. Cameras are split into camera types, which control how a camera can be used, and camera behaviors, which implement how cameras update.
 
 ### Input Folder
 
-Holds all code for handling input from the user.
+Holds all code for handling input from the user. These are just wrappers around MonoGame's input classes with some additional utility functionality.
 
 ### Network
 
-Holds the Client.cs file that controls and maintains the connection to the server.
+Holds the Client.cs file that controls and maintains the connection to the server. The client is the wrapper around the Lidgren client, which manages packet routing.
 
 ### Program.cs
 
@@ -54,12 +54,12 @@ Controls the state information displayed in the client GUI.
 
 The main workhorse behind rendering on the client side. Relevant methods are described below
 
-* CheckLogin() : Checks the value of what is entered in the team ID of the SimViewerStartupWindow. This will set an integer value accordingly which will determine what is displayed to the user.
+* `CheckLogin()` : Checks the value of what is entered in the team ID of the SimViewerStartupWindow. This will set an integer value accordingly which will determine what is displayed to the user.
 
-* SimulationManager() : Initiates and loads all models as well as initiating an instance of the simulation.
+* `SimulationManager()` : Initiates and loads all models as well as initiating an instance of the simulation.
 
-* TranslateEntityPacket() : Translates the packet sent from the SimManger (server) side. Used to render accurate information in the client.
+* `TranslateEntityPacket()` : Translates the packet sent from the SimManger (server) side. Used to render accurate information in the client.
 
-* TranslateMissilePacket() : Same as above, but for the missile entity.
+* `TranslateMissilePacket()` : Same as above, but for the missile entity.
 
-* Render() : Renders all entities and sets the active camera and follow behavior.
+* `Render()` : Renders all entities and sets the active camera and follow behavior.
